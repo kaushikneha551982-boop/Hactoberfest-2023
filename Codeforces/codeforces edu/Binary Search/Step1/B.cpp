@@ -22,7 +22,7 @@ int32_t main()
         cin >> q;
         while (s <= e)
         {
-            int mid = (s + e) / 2;
+            int mid = s+(e-s) / 2;
             if (arr[mid] > q)
             {
                 e = mid - 1;

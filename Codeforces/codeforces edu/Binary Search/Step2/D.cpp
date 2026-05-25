@@ -35,7 +35,7 @@ void Solution()
 
     int tl = 0, tr = 1e7 + 1;
     while (tl < tr){
-        ll timeslot = (tl + tr) / 2;
+        ll timeslot = tl+(tr-tl) / 2;
         if (goodTimeSlot(timeslot, m, assistants))
             tr = timeslot;
         else

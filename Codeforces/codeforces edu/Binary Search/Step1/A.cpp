@@ -23,7 +23,7 @@ int32_t main()
         int flag = 0;
         while (s <= e)
         {
-            int m = (s + e) / 2;
+            int m = s+(e-s) / 2;
             if (arr[m] == target)
             {
                 cout << "YES" << endl;

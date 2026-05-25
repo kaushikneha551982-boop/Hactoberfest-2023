@@ -23,7 +23,7 @@ int32_t main()
     ll val, copys;
     while (s + 1 < e)
     {
-        ll mid = (s + e) / 2;
+        ll mid = s+(e-s) / 2;
         if (mid < x)
         {
             s = mid;

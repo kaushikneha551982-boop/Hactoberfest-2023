@@ -27,7 +27,7 @@ int32_t main()
     double s = 0, e = 1e7 + 1;
     while (s + 1e-7 < e)
     {
-        double mid = (s + e) / 2;
+        double mid = s+(e-s) / 2;
         cout << fixed << setprecision(10);
         int val = fn(mid, n);
         if (val >= k)

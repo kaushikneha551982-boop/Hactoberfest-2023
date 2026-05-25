@@ -15,7 +15,7 @@ int32_t main()
     int q = 100;
     while (q--)
     {
-        double mid = (s + e) / 2;
+        double mid = s+(e-s) / 2;
         double val = mid * mid + sqrt(mid);
         if (val > c)
             e = mid;
